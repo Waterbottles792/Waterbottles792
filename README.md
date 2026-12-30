@@ -6,7 +6,7 @@
 
 *I build AI systems, use AI to secure systems, and secure the AI systems we build.*
 
-[**LinkedIn**](https://linkedin.com/in/YOUR-HANDLE) · [**Portfolio**](https://YOUR-PORTFOLIO-URL) · [**X**](https://x.com/YOUR-HANDLE) · [**Email**](mailto:YOUR-EMAIL)
+[**LinkedIn**](https://www.linkedin.com/in/p-vikram-kishore-8482ab330/) · [**Portfolio**](https://vikramkishore.vercel.app/) · [**X**](https://x.com/Waterbottle792) · [**Email**](mailto:vikramkishore.biz@gmail.com)
 
 </div>
 
